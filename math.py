@@ -39,25 +39,18 @@ def run_operation():
     
     if (function_type == 1):
         num_out = num_a + num_b
-        print("1 was selected")
     elif (function_type == 2):
         num_out = num_a - num_b
-        print("2 was selected")
     elif (function_type == 3):
         num_out = num_a * num_b
-        print("3 was selected")
     elif (function_type == 4):
         num_out = num_a / num_b
-        print("4 was selected")
     elif (function_type == 5):
         num_out = num_a ** num_b
-        print("5 was selected")
     elif (function_type == 6):
         num_out = num_a ** (1/num_b)
-        print("6 was selected")
     elif (function_type == 7):
         num_out = num_a % num_b
-        print("7 was selected")
     else:
         print("you failed to input a permitted operation")
         determine_requested_math_operation()
