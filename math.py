@@ -79,4 +79,3 @@ def run_operation():
         determine_requested_math_operation()
 
 determine_requested_math_operation()
-determine_requested_math_operation()
